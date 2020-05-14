@@ -34,3 +34,9 @@
 * Priekš HTML, CSS un JS:
 [w3schools.com](https://www.w3schools.com/default.asp)
 [html.com](https://html.com/)
+
+Mājas lapa izskatās nedaudz citādāk nekā prototipā, jo dažas mājas lapas funkcijas nav pievienotas un tika veikti daži dizaina uzlabojumi(pēc aprūpes centra vadītājas norādījumiem).
+
+### Šeit var apskatīt prezentāciju par mājas lapas prototipu:[Mājas lapas prototips](https://siguldaspilsetasviduss-my.sharepoint.com/:p:/g/personal/laura_rengarte_siguldaspv_edu_lv/EX6VZAg_0MRPuqr57K83K_sBCSWRG0nBtR-5XG-veCuASA?e=I8u8Fc)
+
+### Šeit var apskatīt prezentāciju par gatavo mājas lapu:[Mājas lapa](https://siguldaspilsetasviduss-my.sharepoint.com/:p:/g/personal/laura_rengarte_siguldaspv_edu_lv/ETsQuuXDCxdGni-TeX8YGNIBXRQRCjdZj8gGKFi19hIX-Q?e=Y0tvlK)
