@@ -1,5 +1,5 @@
 ### Kas ir mājas lapa?
--mājas lapa ir viens no efektīvākajiem informācijas nodošanas veidiem internetā.​
+*mājas lapa ir viens no efektīvākajiem informācijas nodošanas veidiem internetā.​
 
 ### Kādam nolūkam parasti veido mājas lapas?
 -Lai iepazīstinātu cilvēkus ar savu produktu vai pakalpojumu;​
