@@ -11,7 +11,7 @@
 
 ### Kādam mērķim paredzēta mana mājas lapa?
 * Lai iepazīstinātu ar pakalpojumu un tā sniedzēju;​
-* Lai radītu priekšstatu par sevi, saviem darbiem, produktiem, uzņēmumu;​
+* Lai radītu priekšstatu par aprūpes centru un sniegtu nepieciešamo informāciju;​
 
 ### Kāpēc tāda izvēle? 
 * Es vēlējos izveidot mājas lapu, kuru, iespējams, arī izmantos. Nevēlējos taisīt digitālo portfolio, jo nesaskatīju nepieciešamību tādu izmantot, un likās lietderīgāk izmantot laiku lai izveidotu mājas lapu priekš SAC Allaži.
